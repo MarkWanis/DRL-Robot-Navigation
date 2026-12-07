@@ -516,6 +516,7 @@ if __name__ == '__main__':
     action_dim = 2
 
     # Create the network
+    # Create the file
     network = td3(state_dim, action_dim)
     try:
         network.load(file_name, "./DRL_robot_navigation_ros2/src/td3/scripts/pytorch_models")
